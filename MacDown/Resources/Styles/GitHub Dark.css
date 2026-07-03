@@ -1,0 +1,124 @@
+/*
+ * GitHub Dark - MacDown preview theme
+ * A dark-mode preview stylesheet modelled on GitHub's dark color palette.
+ */
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+    color: #c9d1d9;
+    background-color: #0d1117;
+    max-width: 42em;
+    margin: 0 auto;
+    padding: 2em 1.2em 4em 1.2em;
+    word-wrap: break-word;
+}
+
+a { color: #58a6ff; text-decoration: none; }
+a:hover { text-decoration: underline; }
+a code, a:link code, a:visited code { color: #58a6ff; }
+
+h1, h2, h3, h4, h5, h6 {
+    margin: 1.4em 0 0.6em 0;
+    font-weight: 600;
+    line-height: 1.25;
+    color: #e6edf3;
+}
+h1 { font-size: 2em; padding-bottom: .3em; border-bottom: 1px solid #21262d; }
+h2 { font-size: 1.5em; padding-bottom: .3em; border-bottom: 1px solid #21262d; }
+h3 { font-size: 1.25em; }
+h4 { font-size: 1em; }
+h5 { font-size: .875em; }
+h6 { font-size: .85em; color: #8b949e; }
+h1:first-child, h2:first-child { margin-top: 0; }
+
+p, ul, ol, dl, blockquote, table, pre { margin: 0 0 1em 0; }
+
+ul, ol { padding-left: 2em; }
+li + li { margin-top: .25em; }
+
+blockquote {
+    margin: 0 0 1em 0;
+    padding: 0 1em;
+    color: #8b949e;
+    border-left: .25em solid #30363d;
+}
+blockquote > :first-child { margin-top: 0; }
+blockquote > :last-child { margin-bottom: 0; }
+
+code, tt {
+    font-family: "SFMono-Regular", "SF Mono", Menlo, Monaco, Consolas, "Liberation Mono", monospace;
+    font-size: 85%;
+    padding: .2em .4em;
+    margin: 0;
+    border-radius: 6px;
+    background-color: rgba(110, 118, 129, 0.4);
+    color: #c9d1d9;
+}
+
+pre {
+    padding: 1em;
+    overflow: auto;
+    font-size: 85%;
+    line-height: 1.45;
+    border-radius: 6px;
+    background-color: #161b22;
+    border: 1px solid #30363d;
+}
+pre code, pre tt {
+    padding: 0;
+    margin: 0;
+    font-size: 100%;
+    background: transparent;
+    border: 0;
+    color: #c9d1d9;
+}
+
+hr {
+    height: .25em;
+    padding: 0;
+    margin: 1.6em 0;
+    background-color: #30363d;
+    border: 0;
+}
+
+table {
+    border-collapse: collapse;
+    display: block;
+    width: 100%;
+    overflow: auto;
+}
+table th, table td { padding: .4em .9em; border: 1px solid #30363d; }
+table th { font-weight: 600; background-color: #161b22; }
+table tr { background-color: #0d1117; border-top: 1px solid #21262d; }
+table tr:nth-child(2n) { background-color: #161b22; }
+
+img { max-width: 100%; background-color: #0d1117; }
+
+kbd {
+    display: inline-block;
+    padding: 3px 5px;
+    font-size: 11px;
+    line-height: 10px;
+    color: #c9d1d9;
+    vertical-align: middle;
+    background-color: #161b22;
+    border: solid 1px #30363d;
+    border-bottom-color: #30363d;
+    border-radius: 6px;
+    box-shadow: inset 0 -1px 0 #30363d;
+}
+
+/* Task list checkboxes */
+input[type="checkbox"] { margin-right: .4em; }
+
+/* Prism / highlighted code fences inherit the dark <pre> background. */
+.token.comment, .token.prolog, .token.doctype, .token.cdata { color: #8b949e; }
+.token.punctuation { color: #c9d1d9; }
+.token.keyword, .token.tag, .token.operator { color: #ff7b72; }
+.token.string, .token.attr-value { color: #a5d6ff; }
+.token.function, .token.class-name { color: #d2a8ff; }
+.token.number, .token.boolean, .token.constant { color: #79c0ff; }
+.token.property, .token.attr-name, .token.symbol { color: #79c0ff; }
+.token.selector, .token.builtin { color: #7ee787; }
